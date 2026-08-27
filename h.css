@@ -1,0 +1,68 @@
+nav{
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+    padding: 15px;
+    margin: 20px;
+}
+nav a{
+    padding: 15px;
+    margin: 10px;
+    color: black;
+    text-decoration: none;
+}
+nav a:hover{
+    color: palevioletred;
+    text-decoration: underline;
+}
+
+nav p{
+    color: palevioletred;
+    font-size: 10px;
+    font-weight: light;
+}
+input{
+    height: 35px;
+    width: 290px;
+    border-radius: 15px;
+    border-color: black;
+}
+
+a button{
+    border: 2px solid palevioletred;
+    color: palevioletred;
+    background-color: white;
+    height: 30px;
+    margin: 3px;
+    text-align: center;
+}
+a button:hover{
+    background-color: palevioletred;
+    color: white;
+   
+}
+.g{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+footer{
+    display: flex;
+    flex-direction: row;
+    font-family: cursive;
+    font-size: large;
+    background-color: palevioletred;
+    font-style: italic;
+    justify-content: center;
+    margin-top: 250px;
+}
+p{
+    color: palevioletred;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: large;
+}
+footer div{
+    color: white;
+    padding: 20px;
+    margin: 5px;
+}
